@@ -2,11 +2,11 @@
 
 This directory is intended to become the GitHub profile repository.
 
-If the final GitHub username is not `chung198708-spec`, rename this directory to the final username before creating the repository.
+The final GitHub username is `pipi-manufacturing-ai`, and this directory is the local working copy for `pipi-manufacturing-ai/pipi-manufacturing-ai`.
 
 ## Before Publishing
 
-- Confirm the username.
+- Confirm the username remains `pipi-manufacturing-ai`.
 - Confirm the banner is acceptable as a placeholder.
 - Confirm no real company logo or real screenshot is used.
 - Confirm pinned repository names.

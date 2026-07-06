@@ -12,7 +12,7 @@ My work turns ERP facts into clean/mart data, operating judgment, action queues,
 
 ## Current Focus
 
-**[Company Operations Control Tower](https://github.com/chung198708-spec/company-operations-control-tower)** is the main project.
+**[Company Operations Control Tower](https://github.com/pipi-manufacturing-ai/company-operations-control-tower)** is the main project.
 
 It is not a generic BI dashboard. It is an operating layer for manufacturing companies that already have ERP data, but still rely on people to download reports, merge spreadsheets, reconcile versions, explain exceptions, and chase daily actions.
 
@@ -38,7 +38,7 @@ The first deep slice is procurement and inventory: shortage warnings, order timi
 
 | Repository | Role | Status |
 | --- | --- | --- |
-| [`company-operations-control-tower`](https://github.com/chung198708-spec/company-operations-control-tower) | Flagship control tower concept, architecture, demo contracts, and public-safe product notes | Public-safe draft |
+| [`company-operations-control-tower`](https://github.com/pipi-manufacturing-ai/company-operations-control-tower) | Flagship control tower concept, architecture, demo contracts, and public-safe product notes | Public-safe draft |
 | `manufacturing-agent-skills` | Reusable Codex Skills and workflow rules for manufacturing operations, BP writing, agent design, and review gates | Local draft, not published yet |
 | `manufacturing-ops-public-lab` | Public-safe demo datasets, data contracts, example action queues, and sanitized case notes | Local draft, not published yet |
 
