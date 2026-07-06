@@ -24,7 +24,7 @@ The first deep slice is procurement and inventory: shortage warnings, order timi
 - Read-only ERP-to-clean/mart workflows.
 - Cross-domain action queues for daily operations.
 - Human-review boundaries for procurement, inventory, delivery, inbound, customs, and cost-reduction scenarios.
-- Public-safe demo packages and reusable Codex Skills distilled from real work.
+- Public-safe portfolio packages distilled from real work.
 
 ## What I Do Not Claim
 
@@ -38,9 +38,7 @@ The first deep slice is procurement and inventory: shortage warnings, order timi
 
 | Repository | Role | Status |
 | --- | --- | --- |
-| [`company-operations-control-tower`](https://github.com/pipi-manufacturing-ai/company-operations-control-tower) | Flagship control tower concept, architecture, demo contracts, and public-safe product notes | Public-safe draft |
-| `manufacturing-agent-skills` | Reusable Codex Skills and workflow rules for manufacturing operations, BP writing, agent design, and review gates | Local draft, not published yet |
-| `manufacturing-ops-public-lab` | Public-safe demo datasets, data contracts, example action queues, and sanitized case notes | Local draft, not published yet |
+| [`company-operations-control-tower`](https://github.com/pipi-manufacturing-ai/company-operations-control-tower) | Portfolio version of the flagship control tower project: README, poster, 1-minute demo, mock data, simplified code, and public-safe boundaries | Public portfolio |
 
 ## Useful Boundary
 
